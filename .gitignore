@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.so
+.pytest_cache/
+*.log
+*.pot
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+data/faiss_index.bin
+data/doc_store.jsonl
+data/metrics.jsonl
+data/eval_results.jsonl
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem

@@ -1,0 +1,12 @@
+[project]
+name = "ask-my-docs-rag"
+version = "0.1.0"
+description = "Production RAG system with hybrid retrieval, reranking, Crew AI, Groq, and CI-gated evaluation"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.coverage.run]
+source = ["src"]
